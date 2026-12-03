@@ -17,7 +17,7 @@ public class Veiculo {
 	@GeneratedValue(strategy=GenerationType.IDENTITY)
 	private long id;
 	
-	private String modelo, marca, cor, descrição;
+	private String modelo, marca, cor, descricao;
 	private double preco;
 	private int quantidade;
 	private int ano;
@@ -62,12 +62,12 @@ public class Veiculo {
 		this.cor = cor;
 	}
 
-	public String getDescrição() {
-		return descrição;
+	public String getDescricao() {
+		return descricao;
 	}
 
-	public void setDescrição(String descrição) {
-		this.descrição = descrição;
+	public void setDescricao(String descricao) {
+		this.descricao = descricao;
 	}
 
 	public double getPreco() {
